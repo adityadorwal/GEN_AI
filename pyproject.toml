@@ -1,0 +1,22 @@
+[project]
+name = "gen-ai-master-plan"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "accelerate",
+    "chromadb",
+    "datasets",
+    "faiss-cpu",
+    "gradio",
+    "langchain",
+    "langgraph",
+    "pdfminer-six",
+    "peft",
+    "pydantic",
+    "ragas",
+    "sentence-transformers",
+    "transformers",
+    "trulens-eval",
+]
